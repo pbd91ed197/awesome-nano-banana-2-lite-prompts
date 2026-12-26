@@ -36,7 +36,7 @@ Nano Banana 2 Lite is Nano Banana 2 Lite — low-cost fast generation for high-v
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-25
+- Last updated: 2026-12-26
 - apimart.ai/model/nano-banana-2-lite
 
 ## Browse by Category
